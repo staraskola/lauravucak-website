@@ -404,3 +404,5 @@ footer nav{justify-content:center;flex-wrap:wrap}
 footer .cr span{white-space:nowrap}
 footer .cr span+span::before{content:"· "}
 @media(max-width:560px){footer .cr span{display:block}footer .cr span+span::before{content:none}}
+footer .flogo{display:block;margin-bottom:4px}
+footer .flogo img{height:92px;width:auto;display:block}
