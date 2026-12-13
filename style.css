@@ -394,3 +394,13 @@ nav.hdr .logo img{height:38px}
 nav.hdr .logo span{font-size:9.5px}
 @media(max-width:1060px){nav.hdr .left .links{display:none}}
 @media(max-width:400px){nav.hdr .logo img{height:34px}nav.hdr .logo span{font-size:8.5px}}
+/* saubere Ränder WhatsApp/Insta-Buttons */
+.btn.wa,.btn.ig{border:0;background-origin:border-box;background-clip:border-box;-webkit-background-clip:border-box}
+.btn.wa{box-shadow:0 8px 22px -8px rgba(31,168,81,.55)}
+.btn.ig{box-shadow:0 8px 22px -8px rgba(214,41,118,.55)}
+/* Footer mittig */
+footer .in{flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:16px}
+footer nav{justify-content:center;flex-wrap:wrap}
+footer .cr span{white-space:nowrap}
+footer .cr span+span::before{content:"· "}
+@media(max-width:560px){footer .cr span{display:block}footer .cr span+span::before{content:none}}
