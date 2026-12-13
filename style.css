@@ -357,3 +357,5 @@ h1{font-size:clamp(40px,5.4vw,70px)}
  .skills{gap:10px}.skills div{padding:16px}
  .contact .cta .btn{width:100%}
 }
+/* Logo v2: LV-Signatur */
+nav .brand img{width:auto;height:34px;border-radius:0;filter:drop-shadow(0 2px 4px rgba(80,60,180,.18))}
