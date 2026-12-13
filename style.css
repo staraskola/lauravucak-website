@@ -269,3 +269,9 @@ footer a:hover{color:var(--ink)}
 @media(max-width:560px){.c1{top:22%}.c2{top:33%}.c3{top:43%}}
 .screen .av i{background:radial-gradient(circle at 35% 35%,#ff8fc0,#6e4cf0 70%)}
 @media(max-width:560px){.c1,.c3{display:none}.c2{top:27%;right:-2%}}
+footer nav{align-items:center}
+footer .ig{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:linear-gradient(160deg,rgba(255,255,255,.95),rgba(255,255,255,.6));border:1px solid rgba(255,255,255,.9);box-shadow:var(--rim),0 6px 16px -8px rgba(40,40,90,.35);transition:transform .2s}
+footer .ig:hover{transform:translateY(-1px)}
+footer .ig svg{width:20px;height:20px;fill:none;stroke:#d62976;stroke-width:1.9}
+footer .ig .f{fill:#d62976;stroke:none}
+footer .in{align-items:center}
