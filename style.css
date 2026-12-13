@@ -217,3 +217,55 @@ footer a:hover{color:var(--ink)}
 @font-face{font-family:"Space Mono";font-weight:700;font-display:swap;src:url(fonts/space-mono-700.woff2) format("woff2")}
 .ref .vis .bc{position:absolute;bottom:clamp(40px,12%,80px);left:0;right:0;text-align:center;font:700 clamp(15px,1.7vw,20px) "Space Mono",ui-monospace,Menlo,monospace;letter-spacing:.32em;padding-left:.32em;color:#EFE9FF;text-shadow:0 0 12px rgba(255,79,216,.9)}
 @media(max-width:860px){.ref .vis .bc{position:static;font-size:15px}}
+
+/* iPhone-Details + Insta-Oberfläche */
+.phone{width:clamp(250px,31vw,310px);aspect-ratio:9/19.5;border-radius:56px;padding:12px}
+.btn-l,.btn-r{position:absolute;width:4px;border-radius:2px;background:linear-gradient(90deg,#8d9098,#e9ebef 50%,#9a9da5)}
+.btn-l{left:-3px}.btn-r{right:-3px;top:27%;height:15%}
+.btn-l.a{top:17%;height:5%}.btn-l.b{top:25%;height:9%}.btn-l.c{top:36%;height:9%}
+.screen{border-radius:45px;background:#000;font-size:12px}
+.status{position:relative;display:flex;align-items:center;justify-content:space-between;padding:14px 24px 4px 30px;height:46px;font-size:13.5px}
+.status b{font-weight:600;letter-spacing:-.01em}
+.status .island{position:absolute;left:50%;top:11px;width:32%;height:27px;transform:translateX(-50%);background:#000;border-radius:20px;box-shadow:0 0 0 1px #111}
+.status .sys{display:flex;align-items:center;gap:5px}
+.status svg{width:17px;height:11px;fill:#fff}
+.batt{width:24px;height:12px;border:1.3px solid rgba(255,255,255,.55);border-radius:4px;padding:1.5px;position:relative}
+.batt::after{content:"";position:absolute;right:-3.5px;top:3.5px;width:1.6px;height:4px;border-radius:0 1px 1px 0;background:rgba(255,255,255,.55)}
+.batt i{display:block;height:100%;width:78%;background:#fff;border-radius:1.5px}
+.ig-top{display:flex;align-items:center;justify-content:space-between;padding:4px 14px 8px}
+.ig-word{font:italic 600 21px/1 "Snell Roundhand","Brush Script MT","Segoe Script",cursive;letter-spacing:.2px}
+.ig-ic{display:flex;gap:14px}
+.screen svg{fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ig-ic svg{width:21px;height:21px}
+.post-h{display:flex;align-items:center;gap:9px;padding:6px 12px;text-align:left;line-height:1.2}
+.post-h b{display:block;font-size:12.5px;font-weight:600}
+.post-h span{font-size:10.5px;opacity:.65}
+.post-h .dots{margin-left:auto;opacity:.9;font-size:10px;letter-spacing:1px}
+.screen .av{width:30px;height:30px}
+.screen .shot{flex:1 1 auto;margin:0;border-radius:0;min-height:0}
+.ig-cta{display:flex;justify-content:space-between;align-items:center;padding:9px 12px;background:#1a5df5;font-size:12px;font-weight:600}
+.ig-cta svg{width:14px;height:14px;stroke-width:2.4}
+.acts{display:flex;gap:14px;padding:9px 12px 4px}
+.acts svg{width:22px;height:22px}
+.acts .liked{fill:#ff3040;stroke:#ff3040}
+.acts .save{margin-left:auto}
+.cap{font-size:11.5px;line-height:1.35;padding:2px 12px 8px;text-align:left;color:rgba(255,255,255,.92)}
+.cap b{font-weight:600}
+.tabs{display:flex;justify-content:space-around;align-items:center;padding:9px 6px 4px;border-top:1px solid rgba(255,255,255,.12)}
+.tabs svg{width:22px;height:22px}
+.tabs .fill{fill:#fff}
+.tabs .me{width:23px;height:23px;border-radius:50%;background:linear-gradient(140deg,#ffd0e0,#b9a6ff);border:1.5px solid #fff}
+.home-ind{width:36%;height:4.5px;border-radius:3px;background:#fff;margin:8px auto 8px}
+.shot .title{bottom:22%}
+.screen .bar,.screen .top{display:none}
+.status svg{stroke:none}
+.status svg{fill:#fff;stroke:none}
+.shot .tag{left:auto;right:12px}
+.c1{left:1%;top:27%;bottom:auto}
+.c2{right:0;top:37%;bottom:auto}
+.c3{left:4%;top:50%;bottom:auto}
+@media(max-width:560px){.c1{left:0;top:26%}.c2{right:0;top:38%}.c3{left:0;top:50%;bottom:auto}}
+.c1{top:23%}.c3{top:41%}
+@media(max-width:560px){.c1{top:22%}.c2{top:33%}.c3{top:43%}}
+.screen .av i{background:radial-gradient(circle at 35% 35%,#ff8fc0,#6e4cf0 70%)}
+@media(max-width:560px){.c1,.c3{display:none}.c2{top:27%;right:-2%}}
