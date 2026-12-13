@@ -406,3 +406,11 @@ footer .cr span+span::before{content:"· "}
 @media(max-width:560px){footer .cr span{display:block}footer .cr span+span::before{content:none}}
 footer .flogo{display:block;margin-bottom:4px}
 footer .flogo img{height:92px;width:auto;display:block}
+/* Insta-Look im Beispiel-Handy */
+@font-face{font-family:"Grand Hotel";src:url(fonts/grand-hotel-latin.woff2) format("woff2");font-display:swap}
+.screen{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,sans-serif}
+.ig-word{font:400 27px/1 "Grand Hotel",cursive;letter-spacing:0;display:flex;align-items:center;gap:2px}
+.ig-word .chev{width:15px;height:15px;stroke-width:2.4;margin-top:4px}
+.screen .av{background:linear-gradient(45deg,#feda75,#fa7e1e 30%,#d62976 60%,#962fbf 85%,#4f5bd5)}
+.screen .acts .n{font-weight:600;font-size:12.5px;margin:0 10px 0 -6px}
+.screen .av i{background:url(img/musterplakat.jpg) 50% 40%/260% auto;border-color:#000}
