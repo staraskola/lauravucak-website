@@ -199,3 +199,18 @@ footer a:hover{color:var(--ink)}
 .legal a{color:var(--acc)}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* Referenz im EAZr-Look: Schwarz, Ice, Pink */
+.ref.glass{background:radial-gradient(70% 90% at 85% 50%,rgba(255,79,216,.38),transparent 70%),radial-gradient(60% 70% at 10% 0%,rgba(239,233,255,.10),transparent 70%),#050403;border-color:rgba(255,79,216,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 0 0 1px rgba(255,79,216,.12),0 40px 90px -30px rgba(255,79,216,.45),0 20px 40px -20px rgba(0,0,0,.5)}
+.ref.glass::after{background:linear-gradient(118deg,rgba(255,255,255,.14) 0%,rgba(255,255,255,.03) 28%,transparent 29%);mix-blend-mode:normal}
+.ref h2{color:#EFE9FF}
+.ref .txt .kick{background:none;color:#FF4FD8}
+.ref .txt .lead{color:rgba(239,233,255,.72)}
+.ref li{background:rgba(239,233,255,.06);border-color:rgba(239,233,255,.18);color:#EFE9FF;box-shadow:none}
+.ref .btn.ghost{background:rgba(239,233,255,.08);border-color:rgba(239,233,255,.3);color:#EFE9FF;box-shadow:inset 0 1px 0 rgba(255,255,255,.15)}
+.ref .btn.ghost:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.15),0 0 22px -4px rgba(255,79,216,.7)}
+.ref .vis{background:transparent;box-shadow:none;margin:0}
+.ref .vis::after{display:none}
+.ref .vis img{height:auto;width:min(60%,280px);filter:drop-shadow(0 0 30px rgba(255,79,216,.6))}
+.ref .vis small{color:rgba(239,233,255,.6)}
+@media(max-width:860px){.ref .vis{min-height:0;padding:32px 0 4px;display:flex;flex-direction:column;align-items:center;gap:12px}.ref .vis img{width:min(50%,200px)}.ref .vis small{position:static}}
