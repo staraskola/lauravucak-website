@@ -442,3 +442,4 @@ footer .flogo img{height:92px;width:auto;display:block}
 .tabs{bottom:14px;padding:8px 6px}
 .home-ind{position:absolute!important;left:50%;bottom:6px;transform:translateX(-50%);margin:0!important;z-index:3}
 .cap2{margin:2px 14px 0;font-size:12px;line-height:1.35;text-align:left;color:#0c0c0d}.cap2 b{font-weight:600}
+.tabs .me{background:url(img/musterplakat.jpg?v=3) 50% 40%/260% auto!important;border:1.5px solid #0c0c0d;box-sizing:border-box}
