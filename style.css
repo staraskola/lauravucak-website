@@ -293,3 +293,20 @@ nav{border-radius:22px}
 .ig-top{padding:2px 14px 6px}
 .home-ind{margin:6px auto 7px}
 .tabs{margin-top:auto}
+/* Pakete: eigene glänzende Farbflächen */
+#leistungen{position:relative}
+.card.pk{color:#fff;border:1px solid rgba(255,255,255,.35);overflow:hidden;min-height:400px;padding:34px}
+.card.pk h3{color:#fff;font-size:24px}
+.card.pk .step{color:rgba(255,255,255,.8);display:flex;align-items:center;gap:10px;-webkit-text-fill-color:currentColor;background:none}
+.card.pk .price{font-size:58px}
+.card.pk .price small{color:rgba(255,255,255,.75)}
+.card.pk ul{color:rgba(255,255,255,.92);margin-top:auto}
+.card.pk li::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/11px no-repeat,rgba(255,255,255,.22)}
+.card.pk::after{mix-blend-mode:normal;background:linear-gradient(125deg,rgba(255,255,255,.38) 0%,rgba(255,255,255,.08) 28%,rgba(255,255,255,0) 29%,rgba(255,255,255,0) 100%)}
+.card.pk::before{content:"";position:absolute;right:-30%;bottom:-40%;width:90%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.35),transparent);pointer-events:none}
+.card.pk.blue{background:linear-gradient(155deg,#5aa2ff 0%,#1f6fff 45%,#0a49c9 100%);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.6),0 30px 60px -24px rgba(10,73,201,.65)}
+.card.pk.violet{background:linear-gradient(155deg,#c48bff 0%,#8a5cff 45%,#ff5fa2 110%);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.6),0 30px 60px -24px rgba(138,92,255,.65)}
+.card.pk.dark{background:radial-gradient(90% 70% at 100% 0%,rgba(255,95,162,.55),transparent 60%),radial-gradient(80% 70% at 0% 100%,rgba(90,162,255,.45),transparent 60%),linear-gradient(160deg,#24222e,#0c0b12);border-color:rgba(255,255,255,.22);box-shadow:inset 0 1.5px 0 rgba(255,255,255,.35),0 0 0 1px rgba(138,92,255,.35),0 36px 70px -24px rgba(110,76,240,.7);transform:translateY(-10px)}
+.badge{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:#fff;color:#1d1d1f}
+.entry .p{font-size:36px}
+@media(max-width:980px){.card.pk.dark{transform:none}.card.pk{min-height:0}}
