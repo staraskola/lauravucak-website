@@ -359,3 +359,7 @@ h1{font-size:clamp(40px,5.4vw,70px)}
 }
 /* Logo v2: LV-Signatur */
 nav .brand img{width:auto;height:34px;border-radius:0;filter:none}
+.btn.ig{color:#fff;background:linear-gradient(45deg,#feda75 0%,#fa7e1e 22%,#d62976 50%,#962fbf 76%,#4f5bd5 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 22px -8px rgba(214,41,118,.6)}
+.btn.ig:hover{transform:translateY(-1px)}
+.btn.ig svg{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:1.8}
+.btn.ig svg .f{fill:#fff;stroke:none}
