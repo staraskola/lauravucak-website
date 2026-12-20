@@ -488,3 +488,10 @@ footer .flogo img{height:92px;width:auto;display:block}
 .path .s3 h3{background:linear-gradient(90deg,#6a3df0,#e0408a);-webkit-background-clip:text;background-clip:text;color:transparent}
 @media(max-width:860px){.card-me{max-width:420px;grid-template-columns:auto minmax(0,1fr);text-align:left;padding:22px 24px;gap:20px}.card-me img{width:84px}.card-me span{font-size:13px}.card-me b{padding-left:0}}
 @media(max-width:560px){.path h3{font-size:19px}.path p{font-size:15px}.path .ico{width:46px;height:46px;border-radius:14px}.path li{grid-template-columns:46px minmax(0,1fr);column-gap:16px}.path li::before{left:22px}}
+
+/* WhatsApp neben Insta (Noah 20.12.) */
+nav.hdr .nwa{margin-left:8px;color:#1fa851}
+nav.hdr .nwa svg{stroke-width:1.6;stroke-linejoin:round}
+footer .ig.wa svg{stroke:#1fa851;stroke-width:1.7;stroke-linejoin:round}
+footer nav .ig.wa{margin-left:-12px}
+.alt-mail{color:var(--mute);font-size:14px;margin-top:2px}.alt-mail a{color:var(--mute);text-underline-offset:3px}
