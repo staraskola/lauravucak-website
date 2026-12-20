@@ -143,7 +143,7 @@ nav .btn{min-height:42px;padding:0 20px;font-size:15px}
 @media(max-width:560px){.promise{grid-template-columns:minmax(0,1fr)}}
 
 /* Kundenportal */
-.portal{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);padding:clamp(28px,4.5vw,60px);align-items:center}
+.portal{overflow:hidden;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);padding:clamp(28px,4.5vw,60px);align-items:center}
 .portal .txt{display:flex;flex-direction:column;gap:18px}
 .portal .kick{margin:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .portal .soon{font-size:13px;color:var(--ink);-webkit-text-fill-color:var(--ink);background:rgba(255,255,255,.85);border:1px solid rgba(0,0,0,.06);padding:4px 11px;border-radius:999px}
@@ -153,10 +153,11 @@ nav .btn{min-height:42px;padding:0 20px;font-size:15px}
 .feats b{display:block;font-weight:500;font-family:"Inter Tight",Inter,sans-serif;font-size:18px;letter-spacing:-.01em}
 .feats span{color:var(--mute);font-size:15.5px}
 .portal .note{color:var(--mute);font-size:14.5px}
-.portal .vid{display:flex;flex-direction:column;align-items:center;gap:10px}
-.portal video{width:100%;max-width:340px;aspect-ratio:9/16;height:auto;border-radius:24px;background:#eef;box-shadow:0 30px 70px -28px rgba(40,40,110,.45),0 0 0 1px rgba(255,255,255,.8)}
+.portal .vid{width:100%;max-width:340px;justify-self:center;display:flex;flex-direction:column;gap:10px}
+.portal video{display:block;width:100%;max-width:100%;aspect-ratio:9/16;height:auto;object-fit:cover;border-radius:24px;background:#eef;box-shadow:0 30px 70px -28px rgba(40,40,110,.45),0 0 0 1px rgba(255,255,255,.8)}
 .portal .vid small{color:var(--mute);font-size:12.5px;text-align:center}
-@media(max-width:860px){.portal{grid-template-columns:minmax(0,1fr)}.portal .vid{order:-1}}
+@media(max-width:860px){.portal{grid-template-columns:minmax(0,1fr)}.portal .vid{order:-1;max-width:260px}}
+#kundenportal{overflow:hidden}
 
 /* Referenz */
 .ref{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden}
