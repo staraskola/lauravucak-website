@@ -145,7 +145,8 @@ nav .btn{min-height:42px;padding:0 20px;font-size:15px}
 /* Kundenportal */
 .portal{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);padding:clamp(28px,4.5vw,60px);align-items:center}
 .portal .txt{display:flex;flex-direction:column;gap:18px}
-.portal .kick{margin:0}
+.portal .kick{margin:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.portal .soon{font-size:13px;color:var(--ink);-webkit-text-fill-color:var(--ink);background:rgba(255,255,255,.85);border:1px solid rgba(0,0,0,.06);padding:4px 11px;border-radius:999px}
 .portal .lead{font-size:18px;max-width:50ch}
 .feats{list-style:none;padding:0;margin:4px 0 0;display:grid;gap:12px}
 .feats li{padding:14px 18px;border-radius:18px;background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.85);box-shadow:0 2px 8px -4px rgba(40,40,90,.18)}
