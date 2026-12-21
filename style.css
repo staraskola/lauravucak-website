@@ -503,5 +503,3 @@ footer .credit:hover{opacity:1;color:var(--ink)}
 footer .skyline{border:0;padding:0;display:block;margin-bottom:-1px}
 footer .skyline i{display:block;width:100%;aspect-ratio:2160/628;-webkit-mask:url(img/skyline.png) center bottom/100% auto no-repeat;mask:url(img/skyline.png) center bottom/100% auto no-repeat}
 footer.sky-grau .skyline i{background:linear-gradient(180deg,rgba(60,58,80,.16),rgba(60,58,80,.07))}
-footer.sky-glas .skyline{filter:drop-shadow(0 -1px 0 rgba(255,255,255,1)) drop-shadow(0 8px 18px rgba(70,60,130,.14))}
-footer.sky-glas .skyline i{background:linear-gradient(180deg,rgba(255,255,255,.95) 0%,rgba(246,243,255,.85) 55%,rgba(226,220,250,.8) 100%)}
